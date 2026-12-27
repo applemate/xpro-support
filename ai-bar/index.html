@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Bar Limits: Support and Privacy</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #111111;
+      --card: #1b1b1d;
+      --text: #f4f1ea;
+      --muted: #a8a39a;
+      --line: #2c2c2e;
+      --accent: #7eb6ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 64px 24px 96px;
+    }
+    h1 { font-size: 32px; letter-spacing: -0.03em; margin: 0 0 8px; }
+    h2 { font-size: 20px; margin: 36px 0 10px; }
+    p, li { color: var(--muted); }
+    a { color: var(--accent); }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 32px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 22px 24px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>AI Bar Limits</h1>
+    <p class="meta">Menu bar app for macOS · Support and privacy · Effective December 27, 2026</p>
+
+    <div class="card">
+      <p>AI Bar Limits shows how much of your Codex, Claude, Cursor, and Antigravity plans you have used, and when each limit resets. It needs macOS 14 or later.</p>
+    </div>
+
+    <h2>Support</h2>
+    <p>Questions about the app, a purchase, or this page: <a href="mailto:craigcosmo@me.com">craigcosmo@me.com</a>.</p>
+
+    <h2>Signing in</h2>
+    <p>Open <strong>Settings</strong> in AI Bar and choose <strong>Sign in</strong> next to Codex, Claude, or Cursor. Your browser opens that service’s own sign-in page. When you finish there, usage appears in the menu bar.</p>
+    <p>To stop, choose <strong>Sign out</strong> next to the plan in Settings.</p>
+    <p>Antigravity usage is read from the Antigravity command line tool installed on your Mac.</p>
+
+    <h2>Usage is missing or out of date</h2>
+    <ul>
+      <li>Check that the plan is turned on under <strong>Settings › Plans</strong>.</li>
+      <li>If a sign-in has expired, sign out of that plan in Settings and sign in again.</li>
+      <li>If it still doesn’t update, email us with your macOS version and the message AI Bar shows.</li>
+    </ul>
+
+    <h2>Free month and unlock</h2>
+    <p>AI Bar is free for one month. After that, a one-time purchase through Apple unlocks it. To restore the purchase, open <strong>Settings › License</strong> and choose <strong>Restore Purchase</strong> with the same Apple ID. Refunds are handled by Apple.</p>
+
+    <h2 id="privacy">Privacy</h2>
+    <p>The developer does not collect any data from AI Bar. There is no AI Bar account or server, no analytics, no advertising, and no tracking. AI Bar does not upload your prompts or code.</p>
+
+    <h2>What stays on your Mac</h2>
+    <p>Sign-in tokens for Codex, Claude, and Cursor are stored in the Mac Keychain. Your settings, recent usage readings, and the date your free month started are stored on your Mac.</p>
+
+    <h2>What leaves your Mac</h2>
+    <p>When you sign in and while usage refreshes, AI Bar contacts the services you connected: OpenAI for Codex, Anthropic for Claude, and Cursor. The Antigravity command line tool contacts Antigravity. Those services handle the requests under their own privacy policies. Purchases and restores go through Apple. We do not receive your card number, Apple ID password, or billing address.</p>
+
+    <h2>Contact</h2>
+    <p>Craig Nguyen<br><a href="mailto:craigcosmo@me.com">craigcosmo@me.com</a></p>
+
+    <p class="meta">AI Bar is not affiliated with OpenAI, Anthropic, Anysphere, Cursor, or Google.</p>
+  </main>
+</body>
+</html>
